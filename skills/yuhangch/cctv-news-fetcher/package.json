@@ -4,6 +4,6 @@
     "description": "Fetch news from CCTV",
     "main": "scripts/news_crawler.js",
     "dependencies": {
-        "node-html-parser": "^7.0.2"
+        "node-html-parser": "^9.0.23"
     }
 }
