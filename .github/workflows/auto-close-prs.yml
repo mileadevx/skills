@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   auto-close-pr:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - uses: actions/create-github-app-token@v1
         id: app-token
